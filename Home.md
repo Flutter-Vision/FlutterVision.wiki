@@ -1,4 +1,4 @@
-## summary work diagram
+## Summary work diagram
 ![Untitled Diagram](https://user-images.githubusercontent.com/32752004/160860323-a9104768-e339-46b7-ad08-37eef5b3ad01.png)
 
 ## Introduction:
