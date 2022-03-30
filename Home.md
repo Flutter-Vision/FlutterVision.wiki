@@ -1,3 +1,6 @@
+## summary work diagram
+![Untitled Diagram](https://user-images.githubusercontent.com/32752004/160860323-a9104768-e339-46b7-ad08-37eef5b3ad01.png)
+
 ## Introduction:
 - There are 2 fixed branches: Staging and Production
 - There is, ideally, 1 or 2 branches for each person
@@ -32,19 +35,31 @@
 ## Testing:
 1. The tester will, everyday, see the "Ready to Test" section, and access the Staging Server (backtest) to test the issue
 2. If the issue didn't pass the test:
-	2.1. The tester puts the issue back in the "To Do" section, with a label "Declined" added to it
-	2.1.1. The label is necessary for the programmer to know with more clarity that his issue came back and has new
-## information 
-	2.2. The tester then makes a post in the issue's chat explaining what went wrong
-	2.2. Meanwhile, the Staging Manager checks that the "Ready to Test" section is empty, and repeats the process:
-		2.2.1. He will get the upmost issue in the "Test Queue" and pass it to "Ready to Test"
-		2.2.2. He will checkout from your issue[number] branch to the one of the issue currently in "Ready to Test"
-			- If there are no issues left in "Test Queue", he will checkout to Staging branch
+
+    2.1. The tester puts the issue back in the "To Do" section, with a label "Declined" added to it
+
+        2.1.1. The label is necessary for the programmer to know with more clarity that his issue came back and has new
+
+    2.2. The tester then makes a post in the issue's chat explaining what went wrong
+
+    2.2. Meanwhile, the Staging Manager checks that the "Ready to Test" section is empty, and repeats the process:
+
+        2.2.1. He will get the upmost issue in the "Test Queue" and pass it to "Ready to Test"
+
+        2.2.2. He will checkout from your issue[number] branch to the one of the issue currently in "Ready to Test"
+
+            - If there are no issues left in "Test Queue", he will checkout to Staging branch
+
 3. If the issue did pass the test:
-	3.1. The tester puts the issue in the "Ready for Staging" section
-	3.2. Whenever the Staging Manager sees an issue in "Ready for Staging" section, he will merge the issue[number] branch into ## the Staging branch
-	3.3. Then, he will put it in the "Ready for Production" section, where it will stack across the week with other issues
+
+    3.1. The tester puts the issue in the "Ready for Staging" section
+
+    3.2. Whenever the Staging Manager sees an issue in "Ready for Staging" section, he will merge the issue[number] branch into ## the Staging branch
+
+    3.3. Then, he will put it in the "Ready for Production" section, where it will stack across the week with other issues
+
 4. Every monday, then, the Staging Manager will merge the Staging branch into the Production branch
+
 5. Then, he will get all issue cards that are in "Ready for Production" and close them
 
 
