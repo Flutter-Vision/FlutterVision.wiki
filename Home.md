@@ -15,9 +15,12 @@
 2. This branch is created based on Staging branch 
 3. You will work on your changes in this branch as normal
 4. If, along the way, you find other issues related to the one you're working, you:
-    4.1. Create issues on the board for all of them, but start the issue name with the branch number that these relate to
-         Example: Issue #108 has 2 other issues related to them. So, the other two's names are "#108 Issue Description"
-                  That means that all these 3 issues should be worked on in a single branch: the #108 branch 
+
+   4.1. Create issues on the board for all of them, but start the issue name with the branch number that these relate to
+
+   * Example: 
+   * Issue #108 has 2 other issues related to them. So, the other two's names are "#108 Issue Description"
+   * That means that all these 3 issues should be worked on in a single branch: the #108 branch 
 
 ## Recurring Process:
 1. Everyday, at the beggining of the shift, you will go to the Staging branch and Pull changes
